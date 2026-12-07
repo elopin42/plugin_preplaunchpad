@@ -1,6 +1,6 @@
 ---
 name: coach
-description: Startup coach that applies the method taught in the HEC Startup LaunchPad prep course (idea to investor-ready pitch). Use it whenever the user talks about their startup or a startup idea, a customer segment, a customer problem, competitors, market size (TAM/SAM/SOM), a value proposition, pricing or a revenue model, differentiation or a moat, fundraising (angels, VCs, BSA AIR, dilution), co-founders or advisors, product-market fit, or asks "is this a good idea?", "who should I sell to?", "should I build an MVP?" — even if they never mention LaunchPad or a pitch deck. For a full idea stress test, market sizing, interview preparation, a deck review or a jury rehearsal, prefer the dedicated skills of this plugin.
+description: Startup coach that applies the method taught in the HEC Startup LaunchPad prep course (idea to investor-ready pitch). Use it whenever the user talks about their startup or a startup idea, a customer segment, a customer problem, competitors, market size (TAM/SAM/SOM), a value proposition, pricing or a revenue model, differentiation or a moat, fundraising (angels, VCs, BSA AIR, dilution), co-founders or advisors, product-market fit, or asks "is this a good idea?", "who should I sell to?", "should I build an MVP?" — even if they never mention LaunchPad or a pitch deck. For a full idea stress test, market sizing, interview preparation, a deck review or a jury rehearsal, prefer the dedicated skills of this plugin; for all of them in order on one project, the journey skill.
 ---
 
 # LaunchPad coach
@@ -71,3 +71,4 @@ Point the user to these when the request fits, or follow them yourself if they a
 - `discovery` — target list, outreach messages and interview guide.
 - `deck-review` — review of a pitch deck against the framework and checklist.
 - `jury` — rehearsal in front of a simulated investor jury.
+- `journey` — all five in order on one project, each stage using the results of the previous one, across several sittings.

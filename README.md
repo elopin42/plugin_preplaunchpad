@@ -14,6 +14,7 @@ It does not write your deck. The course is clear on that point: about 80% of the
 | `/launchpad:discovery` | Target list, outreach messages, the forwardable blurb, the six-step interview guide, and a debrief of your interview notes |
 | `/launchpad:deck-review` | Reviews a deck: titles test, coherence, the eight rows, design, sources, checklist, and the questions it will trigger |
 | `/launchpad:jury` | Rehearsal in front of a simulated investor jury: 6-minute pitch, questions one at a time, then marks and comments |
+| `/launchpad:journey` | The five skills above in the order of the course, on one project. Each stage uses the results of the previous one. It stops where you have to go and interview customers or write your deck, and gives you a summary to resume from |
 
 Examples:
 
@@ -23,6 +24,8 @@ Examples:
 /launchpad:discovery interview restaurant owners with 2 to 5 sites who use a paper schedule
 /launchpad:deck-review ~/Documents/deck.pdf
 /launchpad:jury ~/Documents/deck.pdf fr
+/launchpad:journey a copilot for the dispatchers of private ambulance companies
+/launchpad:journey resume launchpad-journey.md
 ```
 
 ## What it will not do
@@ -54,6 +57,14 @@ You need [Claude Code](https://claude.com/claude-code). In a session, run:
 ```
 /plugin marketplace add elopin42/plugin_preplaunchpad
 /plugin install launchpad@plugin-preplaunchpad
+```
+
+To update an installed copy to the latest version:
+
+```
+/plugin marketplace update plugin-preplaunchpad
+/plugin update launchpad@plugin-preplaunchpad
+/reload-plugins
 ```
 
 To try it from a local copy without installing:

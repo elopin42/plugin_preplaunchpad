@@ -1,7 +1,7 @@
 {
   "name": "launchpad",
-  "description": "A startup coach built from the HEC Startup LaunchPad prep course: stress-test an idea, define a segment and a problem, size a market bottom-up, prepare customer interviews, review a pitch deck, and rehearse in front of a simulated investor jury.",
-  "version": "1.0.0",
+  "description": "A startup coach built from the HEC Startup LaunchPad prep course: stress-test an idea, define a segment and a problem, size a market bottom-up, prepare customer interviews, review a pitch deck, rehearse in front of a simulated investor jury, or run the whole journey in order.",
+  "version": "1.1.0",
   "author": {
     "name": "ethan lopin"
   },

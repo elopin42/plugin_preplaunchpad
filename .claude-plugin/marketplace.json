@@ -7,7 +7,7 @@
     {
       "name": "launchpad",
       "source": "./",
-      "description": "A startup coach built from the HEC Startup LaunchPad prep course: idea check, segment and problem, market sizing, customer discovery, deck review, jury rehearsal."
+      "description": "A startup coach built from the HEC Startup LaunchPad prep course: idea check, segment and problem, market sizing, customer discovery, deck review, jury rehearsal, and the full journey in order."
     }
   ]
 }
